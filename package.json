@@ -1,0 +1,33 @@
+{
+  "name": "hono-inertia",
+  "version": "1.0.0",
+  "description": "Laravel-like Hono + Inertia + React + Vite structure",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hono/inertia": "^0.2.0",
+    "@hono/zod-validator": "^0.7.6",
+    "@inertiajs/react": "^3.0.3",
+    "hono": "^4.12.15",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite-ssr-components": "^0.6.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@hono/vite-dev-server": "^0.25.3",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  }
+}
